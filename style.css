@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Manrope;
+}
+body {
+  background: hsl(210, 46%, 95%);
+}
+.card {
+  width: 54rem;
+  height: 25rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 10px;
+  display: flex;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.left {
+  width: 22rem;
+  height: 25rem;
+  border-radius: 10px;
+}
+.drawers {
+  width: 22rem;
+  height: 25rem;
+  border-radius: 10px 0 0 10px;
+  object-fit: cover;
+}
+.right {
+  width: 32rem;
+  height: 25rem;
+  background-color: white;
+  padding: 3rem;
+}
+.header {
+  color: hsl(214, 17%, 51%);
+  font-size: 1.4rem;
+  font-weight: 900;
+}
+.text {
+  color: hsl(212, 23%, 69%);
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+.details {
+  margin-top: 3rem;
+  width: 28rem;
+  height: 5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.avatar {
+  width: 50px;
+  border-radius: 50%;
+}
+.author-div {
+  position: relative;
+  right: 18%;
+}
+.author {
+  color: hsl(214, 17%, 51%);
+  font-weight: 700;
+}
+.date {
+  color: hsl(212, 23%, 69%);
+}
+#share-icon {
+  margin-left: 0.8rem;
+  width: 25px;
+  cursor: pointer;
+}
+.icon-div {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: hsl(210, 46%, 95%);
+  display: flex;
+  align-items: center;
+  margin-right: 1rem;
+}
+#share-card {
+  width: 240px;
+  height: 60px;
+  border-radius: 10px;
+  position: absolute;
+  top: 55%;
+  left: 78%;
+  background-color: hsl(217, 19%, 35%);
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  display: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#share-card img {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.share-text {
+  color: hsl(212, 23%, 69%);
+  font-weight: 600;
+}
+#share-card img:hover {
+  transform: scale(1.2);
+  transition: transform 0.15s;
+}
+
+/* Media Queries for Tablet */
+@media (max-width: 800px) {
+  .card {
+    width: 44rem;
+    height: 25rem;
+  }
+  .right {
+    width: 22rem;
+    height: 25rem;
+    background-color: white;
+    padding: 3rem;
+  }
+  .details {
+    margin-top: 3rem;
+    width: 18rem;
+    height: 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .author-div {
+    position: relative;
+    right: 2%;
+  }
+  .header {
+    color: hsl(214, 17%, 51%);
+    font-size: 1.2rem;
+    font-weight: 900;
+  }
+  .text {
+    color: hsl(212, 23%, 69%);
+    margin-top: 1rem;
+    font-size: 1rem;
+  }
+  #share-card {
+    position: absolute;
+    top: 55%;
+    left: 68%;
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    width: 22rem;
+    height: 40rem;
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    display: block;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  .left {
+    height: 24rem;
+  }
+
+  .header {
+    color: hsl(214, 17%, 51%);
+    font-size: 1.1rem;
+    font-weight: 900;
+  }
+  .text {
+    color: hsl(212, 23%, 69%);
+    margin-top: 0.8rem;
+    font-size: 1rem;
+  }
+}
